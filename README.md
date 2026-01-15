@@ -77,6 +77,6 @@ This analysis helps identify demand patterns across different learner segments. 
 
 ---
 
-## 👤 Author
+##  Author
 **Sakshi Bile**  
 Aspiring Data Analyst
